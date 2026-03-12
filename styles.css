@@ -1,0 +1,122 @@
+html, body {
+  /* ensure the html/body elements always fill the viewport and grow with content */
+  height: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  /* apply background to both html and body so side margins inherit the image */
+  background: #000 url("Background.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+body {
+  /* apply the background to the body using a shorthand and include a fallback color */
+  background: #000 url("Background.png") no-repeat center center fixed;
+  background-size: cover;
+  /* prevent any horizontal scrollbars from exposing empty space */
+  overflow-x: hidden;
+}
+
+
+tw-passage[tags~="bad-end"] {
+  
+  background-image: url("badendbg.png") !important;
+  background-size: cover !important;
+  background-repeat: no-repeat!important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+tw-passage[tags~="perserikatan"] {
+  background-image: url("perserikatan.png") !important;
+  background-size: cover !important;
+  background-repeat: no-repeat!important;
+  background-position: center !important;
+  background-attachment: fixed !important;
+}
+
+.avatar {
+  width: 100px;
+  height: auto;
+  float: left;
+  margin-right: 15px;
+}
+
+
+.textbox span {
+      margin: 0;   
+      padding: 0;  
+    }
+
+        .textbox p {
+      margin: 0;   
+      padding: 0;  
+    }
+
+#dialogue-box {
+  width: 800px;
+  height: 120px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  margin: 20px auto;
+}
+
+#narration-box {
+  width: 800px;
+  height: 120px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  font-style: italic;
+  color: #333;
+  background-color: #f9f9f9;
+  margin: 20px auto;
+  max-height: 300px; 
+  overflow-y: auto;
+}
+
+#badend-box {
+  width: 800px;
+  height: 120px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  font-style: italic;
+  color: #ffffff;
+  background-color: rgb(245, 71, 71) ;
+  margin: 20px auto;
+  max-height: 300px; 
+  overflow-y: auto;
+}
+
+#choice-box {
+  width: 700px;
+  border: 2px solid #300684;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: #000000;
+  margin: 20px auto;
+}
+
+#speaker-name {
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+tw-story {
+  /* ensure Twine story wrapper doesn't override the page background */
+  /* remove any background that Twine may apply via later CSS */
+  background: none !important;
+}
+
